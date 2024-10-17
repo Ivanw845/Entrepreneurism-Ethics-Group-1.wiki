@@ -127,22 +127,28 @@ The AI models used by the Halcyon app to predict relapses among users could unin
 Scenario: If the Halcyon algorithm incorrectly flags a user as being at risk for a relapse based on skewed data, this could cause unnecessary anxiety and potentially push the user away from the app. Alternatively, the system could miss a relapse warning, leaving the user without the support they need. 
 Violation of Users’ Rights
 The app’s location tracking feature, while helpful in identifying high-risk areas that can lead to a relapse, can be viewed as a potential infringement on personal freedoms. 
-Scenario: If the Halcyon app tracks users excessively it may come off as invasive. For example, if a recovering gambling addict is repeatedly flagged for simply passing by a casino on their commute to work, this could create a sense of surveillance, undermining their trust in the product.  This is akin to ethical debates that arose from the Apple iPhone location tracking case where users were unaware that their phones were storing detailed location history [2].
+Scenario: If the Halcyon app tracks users excessively it may come off as invasive. For example, if a recovering gambling addict is repeatedly flagged for simply passing by a casino on their commute to work, this could create a sense of surveillance, undermining their trust in the product.  This is akin to ethical debates that arose from the Apple iPhone location tracking case where users were unaware that their phones were storing detailed location history.
 
 **Ethical Safeguards:**
 
 **Data Minimization and Consent Transparency:**
 
 One primary concern with Halcyon is the sensitive data being collected. Data minimization ensures that only essential data is collected and retained by the app/ring while consent transparency means users will have clear and concise control over the data they share with the app. 
+
 **Ethical Experts:** Ethical consulting firms or professional associations such as the International Association of Privacy Professionals (IAPP) with knowledge of HIPAA, GDPR, or other regional data protection regulations will help ensure compliance.
+
 **Implementation:** This safeguard can be implemented by conducting comprehensive data audits to identify non-essential data, developing a consent management interface in the app with granular options to opt out of specific data collection, and ensuring the user experience remains intuitive and accessible with disclosures about what each data option entails
+
 **Measuring Effectiveness:** Pushing user surveys about their experience/satisfaction with the data privacy controls and  monitoring how many users chose to opt in/out of different data categories
 
 **Fairness and Inclusivity in Predictive Models:**
 
-To reduce algorithmic bias from Halcyon’s machine learning models, they must be trained on diverse datasets to avoid disproportionately affecting certain use demographics. Regular algorithm audits will be conducted to align with best practices for algorithmic fairness, as discussed in the literature on the ethics of algorithms, which emphasizes the importance of fairness and inclusivity in automated decision-making systems [3].
+To reduce algorithmic bias from Halcyon’s machine learning models, they must be trained on diverse datasets to avoid disproportionately affecting certain use demographics. Regular algorithm audits will be conducted to align with best practices for algorithmic fairness, as discussed in the literature on the ethics of algorithms, which emphasizes the importance of fairness and inclusivity in automated decision-making systems.
+
 **Ethical Experts:** Ethical AI and data ethics specialists, such as those from academia or consulting firms that specialize in AI fairness will design the fairness criteria.
+
 **Implementation:** This safeguard can be implemented by using fairness-enhancing techniques like data re-weighting to ensure underrepresented groups are adequately represented and continuously refining the model by conducting regular bias audits that test the model’s decisions across different demographics. 
+
 **Measuring Effectiveness:** Measuring the false positive/negative rates across different demographics and collecting feedback from users about their experience with the relapse prediction system. 
 
 **Location Tracking Limitations and User Autonomy:**
