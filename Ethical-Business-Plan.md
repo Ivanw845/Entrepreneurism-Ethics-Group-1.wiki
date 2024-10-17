@@ -31,7 +31,7 @@ sobriety?
 
 **OKR 1:**
 
-Objective: Increase users app engagement in the next 90 days to help with possibility of relapse.
+**Objective:** Increase users app engagement in the next 90 days to help with possibility of relapse.
 Key result: Achieve 70% of active users for first their first 90 days
 Have users check-in daily
 Key result: Obtain 500 user interactions in support forums each month
@@ -112,4 +112,38 @@ are well versed in this area of skill. Legal teams must be assembled to have law
 terms and services is also very important for the companies safe being. Collaborations with
 organizations that are well settled in would help maintain a good user - company relationship as
 well.
+
+**OKR 2:**
+
+**Objective:** Halcyon will improve product effectiveness and reliability by reducing user relapse rates through data collection and self-reported data (surveys) from users. The app will collect and analyze user data, such as heart rate (to track stress), geolocation, and app engagement to identify when someone is at risk of relapse and develop predictive models based on the user’s historical data and behaviors to push alerts and personalized interventions. The app will also regularly survey users on relapse incidents and cross-check these with app usage trends and stress levels collected from the ring. Users at risk of relapse must receive timely notifications and actionable recommendations. The app's demographic would be users between the ages of 25-55, focusing on those in both early and sustained recovery, and is equally distributed among gender and race. Key stakeholders would include the users, addiction treatment centers, and public health organizations. The stakeholders are in a symbiotic relationship of sorts. Some users using the app may be recommended to a nearby Substance Abuse and Mental Health Services Administration (SAMHSA) office, while others may have been recommended the app/ring from their local addiction treatment center. 
+
+**Ethical Impact(s)/Issue(s):**
+
+Privacy and Data Sensitivity
+The Halcyon app/ring collects health data including stress levels and location history to monitor users and alert them of potential relapse risks. Handling this sensitive information raises privacy concerns, particularly in compliance with HIPAA (Health Insurance Portability and Accountability Act) or GDPR (General Data Protection Regulation). 
+Scenario: If Halcyon collects sensitive data like a user’s stress patterns or location and this data is later exposed or shared with third parties without consent, it can lead to severe consequences. One such example is the Google Health case in which Google was scrutinized for accessing patient health data without consent through its partnership with Ascension Health [1]. They received backlash due to the lack of transparency and consent from patients.
+Predictive Algorithm Bias
+The AI models used by the Halcyon app to predict relapses among users could unintentionally create bias or inaccuracies. If the data used to train these models is biased, it can disproportionately impact certain user groups. Predictive algorithms often carry the risk of discriminatory outcomes.
+Scenario: If the Halcyon algorithm incorrectly flags a user as being at risk for a relapse based on skewed data, this could cause unnecessary anxiety and potentially push the user away from the app. Alternatively, the system could miss a relapse warning, leaving the user without the support they need. 
+Violation of Users’ Rights
+The app’s location tracking feature, while helpful in identifying high-risk areas that can lead to a relapse, can be viewed as a potential infringement on personal freedoms. 
+Scenario: If the Halcyon app tracks users excessively it may come off as invasive. For example, if a recovering gambling addict is repeatedly flagged for simply passing by a casino on their commute to work, this could create a sense of surveillance, undermining their trust in the product.  This is akin to ethical debates that arose from the Apple iPhone location tracking case where users were unaware that their phones were storing detailed location history [2].
+
+**Ethical Safeguards:**
+
+Data Minimization and Consent Transparency
+One primary concern with Halcyon is the sensitive data being collected. Data minimization ensures that only essential data is collected and retained by the app/ring while consent transparency means users will have clear and concise control over the data they share with the app. 
+Ethical Experts: Ethical consulting firms or professional associations such as the International Association of Privacy Professionals (IAPP) with knowledge of HIPAA, GDPR, or other regional data protection regulations will help ensure compliance.
+Implementation: This safeguard can be implemented by conducting comprehensive data audits to identify non-essential data, developing a consent management interface in the app with granular options to opt out of specific data collection, and ensuring the user experience remains intuitive and accessible with disclosures about what each data option entails
+Measuring Effectiveness: Pushing user surveys about their experience/satisfaction with the data privacy controls and  monitoring how many users chose to opt in/out of different data categories
+Fairness and Inclusivity in Predictive Models
+To reduce algorithmic bias from Halcyon’s machine learning models, they must be trained on diverse datasets to avoid disproportionately affecting certain use demographics. Regular algorithm audits will be conducted to align with best practices for algorithmic fairness, as discussed in the literature on the ethics of algorithms, which emphasizes the importance of fairness and inclusivity in automated decision-making systems [3].
+Ethical Experts: Ethical AI and data ethics specialists, such as those from academia or consulting firms that specialize in AI fairness will design the fairness criteria.
+Implementation: This safeguard can be implemented by using fairness-enhancing techniques like data re-weighting to ensure underrepresented groups are adequately represented and continuously refining the model by conducting regular bias audits that test the model’s decisions across different demographics. 
+Measuring Effectiveness: Measuring the false positive/negative rates across different demographics and collecting feedback from users about their experience with the relapse prediction system. 
+Location Tracking Limitations and User Autonomy
+Given the sensitivity around location tracking, Halcyon needs to implement location tracking limitations to ensure that users maintain full autonomy over when and how their movements are tracked such as a manual toggle for location services and geofencing thresholds where tracking is activated under specific, user-defined conditions.
+Ethical Experts: Addiction recovery specialists can be consulted to help design user-friendly geofencing options and privacy experts can ensure that location tracking features comply with privacy principles.
+Implementation: This safeguard can be implemented by developing location service toggles into the app which enables users to control tracking easily, creating geofencing features that allow users to define high-risk locations manually, and ensuring all location data is anonymized and encrypted to prevent misuse.
+Measuring Effectiveness: Monitoring how often users toggle on/off location services to asses satisfaction with autonomy controls and collecting feedback on whether users feel empowered to use location services.
 
