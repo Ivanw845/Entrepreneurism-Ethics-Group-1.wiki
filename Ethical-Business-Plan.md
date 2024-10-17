@@ -119,15 +119,23 @@ well.
 
 **Ethical Impact(s)/Issue(s):**
 
-Privacy and Data Sensitivity
+**Privacy and Data Sensitivity:**
+
 The Halcyon app/ring collects health data including stress levels and location history to monitor users and alert them of potential relapse risks. Handling this sensitive information raises privacy concerns, particularly in compliance with HIPAA (Health Insurance Portability and Accountability Act) or GDPR (General Data Protection Regulation). 
-Scenario: If Halcyon collects sensitive data like a user’s stress patterns or location and this data is later exposed or shared with third parties without consent, it can lead to severe consequences. One such example is the Google Health case in which Google was scrutinized for accessing patient health data without consent through its partnership with Ascension Health [1]. They received backlash due to the lack of transparency and consent from patients.
-Predictive Algorithm Bias
+
+**Scenario:** If Halcyon collects sensitive data like a user’s stress patterns or location and this data is later exposed or shared with third parties without consent, it can lead to severe consequences. One such example is the Google Health case in which Google was scrutinized for accessing patient health data without consent through its partnership with Ascension Health [1]. They received backlash due to the lack of transparency and consent from patients.
+
+**Predictive Algorithm Bias:**
+
 The AI models used by the Halcyon app to predict relapses among users could unintentionally create bias or inaccuracies. If the data used to train these models is biased, it can disproportionately impact certain user groups. Predictive algorithms often carry the risk of discriminatory outcomes.
-Scenario: If the Halcyon algorithm incorrectly flags a user as being at risk for a relapse based on skewed data, this could cause unnecessary anxiety and potentially push the user away from the app. Alternatively, the system could miss a relapse warning, leaving the user without the support they need. 
-Violation of Users’ Rights
+
+**Scenario:** If the Halcyon algorithm incorrectly flags a user as being at risk for a relapse based on skewed data, this could cause unnecessary anxiety and potentially push the user away from the app. Alternatively, the system could miss a relapse warning, leaving the user without the support they need.
+ 
+**Violation of Users’ Rights:**
+
 The app’s location tracking feature, while helpful in identifying high-risk areas that can lead to a relapse, can be viewed as a potential infringement on personal freedoms. 
-Scenario: If the Halcyon app tracks users excessively it may come off as invasive. For example, if a recovering gambling addict is repeatedly flagged for simply passing by a casino on their commute to work, this could create a sense of surveillance, undermining their trust in the product.  This is akin to ethical debates that arose from the Apple iPhone location tracking case where users were unaware that their phones were storing detailed location history.
+
+**Scenario:** If the Halcyon app tracks users excessively it may come off as invasive. For example, if a recovering gambling addict is repeatedly flagged for simply passing by a casino on their commute to work, this could create a sense of surveillance, undermining their trust in the product.  This is akin to ethical debates that arose from the Apple iPhone location tracking case where users were unaware that their phones were storing detailed location history.
 
 **Ethical Safeguards:**
 
