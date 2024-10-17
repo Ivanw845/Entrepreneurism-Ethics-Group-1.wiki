@@ -28,20 +28,6 @@ sobriety?
 [Jonathan's OKR.pdf](https://github.com/user-attachments/files/17424670/Jonathan.s.OKR.pdf)
 
 OKR
-**1: Company Summary:**
-Halcyon is a company that strives to return people to a time before their addiction took over their
-lives. Through the use of a fitness device (ring, wristband, smart watch) and a phone app, users
-will be able to track their health levels and sobriety duration. With health level tracking, changes
-in stress levels, heart rate, oxygen levels, and location, the app will react and engage users to
-check if they are under the process of relapse, struggling to stick to their recovery plan, or find
-themselves under a stressful situation. Users will be able to log if they are going to be doing an
-activity that will exert their body, causing elevated levels of breathing/heart rate to avoid false
-alarms. Users are also linked to substance abuse counselors who will help users reach milestones
-through daily check-ins, weekly group meetings with other members, and community chats to
-keep people engaged with their goals. Location services will notify users that they are
-approaching places such as liquor stores, bars, marijuana dispensaries, or casinos if they fall
-under one of these addictions. The data collected is only to be used for the enhancement of
-location of these businesses so users can be aware of their surroundings.
 **2: One Objective & Key Result OKR:**
 Objective: Increase users app engagement in the next 90 days to help with possibility of relapse.
 Key result: Achieve 70% of active users for first their first 90 days
@@ -66,16 +52,6 @@ of the forums, or people who found encouraging words or advice. Key stakeholders
 holders, the company, and guidance counselors.
 
 **3: Ethical Impact(s)/Issues(s):**
-
-Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk |
-
-Patient     |    Low - Mid   |     High     |         Low-Mid           |     
-  
-Company     |      High      |     Low      |         Mid-High          |
-
-Counselor   |      Mid       |     Mid      |         Low-Mid.          |
-
-
 **Patient Stakeholder:** The financial risk will be low to users in comparison to inpatient counseling
 which ranges from around [1] $750-$1000 a week[2017]. Their costs would be a combination of
 purchasing the health tracker ring, smart device such as a smartphone, a smart watch, internet
@@ -133,13 +109,3 @@ are well versed in this area of skill. Legal teams must be assembled to have law
 terms and services is also very important for the companies safe being. Collaborations with
 organizations that are well settled in would help maintain a good user - company relationship as
 well.
-**References:**
-Scripps Research. 2017. Science Changing Life “How much does alcohol counseling cost?”.
-https://scrippsresearchlajolla.com/blog/alcohol-counseling-cost
-Top Class Actions. 2023. Google Search referrer headers $23M class action settlement .
-https://www.refererheadersettlement.com/home/3609/DocumentHandler?docPath=/Documents/_
-5_2010_cv_04809_0193_ORDER_Granting_181_Motion_for_Attorney_Fees_Granting_182_M
-otion_for_Attorney_Fees_Granting_18.pdf
-Life360. 2024. Privacy Policy.
-https://life360-legal.zendesk.com/hc/en-us/articles/16038777217175-Life360-Privacy-Policy#h_
-01GNX5JX5HQ33BTPA3X6Z1HNKR
