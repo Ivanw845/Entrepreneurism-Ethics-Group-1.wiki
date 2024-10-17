@@ -66,6 +66,7 @@ of the forums, or people who found encouraging words or advice. Key stakeholders
 holders, the company, and guidance counselors.
 
 **3: Ethical Impact(s)/Issues(s):**
+
 Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk |
 Patient     |    Low - Mid   |     High     |         Low-Mid           |       
 Company     |      High      |     Low      |         Mid-High          |
