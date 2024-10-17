@@ -12,8 +12,10 @@ Goals: what are the goals?
 
 Idea Origination
 	The road to sobriety is bumpy and one major hurdle that stands in the way for many people is relapse. It takes a great deal of strength to refrain from going back to your old habits and we wanted to make the journey easier for those seeking a better life. We created the app with the community in mind and wanted to make it a social hub for those who want to talk about their sobriety with others dealing with similar experiences. The ring was created to observe stress levels and offer activities outside of your addiction to help fill that void with new and healthy habits. We made daily push notifications to help remind you of your goals and keep you on track because we know the journey to sobriety is a daily battle and we want to be there with you every step of the way.
+
 Purpose/Values/Mission
 	The purpose of this app is to increase the likelihood of success for users. We value & promote happy, healthy, and addiction-free lifestyles. Our mission is to help people stay addiction-free and continue on their path to sobriety. 
+
 Key Questions
 		How can we best equip others with the tools they need to achieve     
 sobriety?
