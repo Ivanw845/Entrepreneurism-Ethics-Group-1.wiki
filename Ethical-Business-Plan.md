@@ -30,6 +30,8 @@ sobriety?
 
 
 OKR
+------------------------------------------------------------------------------------------------------------------------------------------
+Jonathan
 **2: One Objective & Key Result OKR:**
 Objective: Increase users app engagement in the next 90 days to help with possibility of relapse.
 Key result: Achieve 70% of active users for first their first 90 days
@@ -112,3 +114,5 @@ are well versed in this area of skill. Legal teams must be assembled to have law
 terms and services is also very important for the companies safe being. Collaborations with
 organizations that are well settled in would help maintain a good user - company relationship as
 well.
+------------------------------------------------------------------------------------------------------------------------------------------
+Sanad
