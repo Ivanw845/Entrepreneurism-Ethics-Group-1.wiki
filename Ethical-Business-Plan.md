@@ -148,7 +148,10 @@ To reduce algorithmic bias from Halcyon’s machine learning models, they must b
 **Location Tracking Limitations and User Autonomy:**
 
 Given the sensitivity around location tracking, Halcyon needs to implement location tracking limitations to ensure that users maintain full autonomy over when and how their movements are tracked such as a manual toggle for location services and geofencing thresholds where tracking is activated under specific, user-defined conditions.
+
 **Ethical Experts:** Addiction recovery specialists can be consulted to help design user-friendly geofencing options and privacy experts can ensure that location tracking features comply with privacy principles.
+
 **Implementation:** This safeguard can be implemented by developing location service toggles into the app which enables users to control tracking easily, creating geofencing features that allow users to define high-risk locations manually, and ensuring all location data is anonymized and encrypted to prevent misuse.
+
 **Measuring Effectiveness:** Monitoring how often users toggle on/off location services to asses satisfaction with autonomy controls and collecting feedback on whether users feel empowered to use location services.
 
