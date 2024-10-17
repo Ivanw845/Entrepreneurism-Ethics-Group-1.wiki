@@ -88,7 +88,8 @@ company. Privacy risks for themselves would be the leak of their personal identi
 social security, address, name, birth date, etc. If that information were to be leaked, they could be
 victim to identity theft. Conflicting interest would be low since they are there to help people as a
 career choice.
-**Ethical Safeguards:**
+
+**4. Ethical Safeguards:**
 Users will be given a terms and conditions form that lists how their data will be collected and
 used. Most service location data would be used to simply notify users that they are near a
 location that could coax them into relapse. Company’s only interest with user data would be to
