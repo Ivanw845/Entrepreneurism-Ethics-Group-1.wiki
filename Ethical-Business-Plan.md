@@ -4,7 +4,7 @@ Item1: Ethical Business Plan
 
 A. Company Name
 
-	Title Ideas: Halcyon
+	Halcyon
 		         
 
 
