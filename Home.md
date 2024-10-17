@@ -64,6 +64,7 @@ points for contributing, allowing for tier levels to show ranking and enter part
 monthly raffles for gift cards. Users will upvote contributions they believe help with the success
 of the forums, or people who found encouraging words or advice. Key stakeholders are account
 holders, the company, and guidance counselors.
+
 **3: Ethical Impact(s)/Issues(s):**
 Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk |
 Patient     |    Low - Mid   |     High     |         Low-Mid           |       
