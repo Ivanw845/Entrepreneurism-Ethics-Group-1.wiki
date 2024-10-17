@@ -68,9 +68,13 @@ holders, the company, and guidance counselors.
 **3: Ethical Impact(s)/Issues(s):**
 
 Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk |
-Patient     |    Low - Mid   |     High     |         Low-Mid           |       
+
+Patient     |    Low - Mid   |     High     |         Low-Mid           |     
+  
 Company     |      High      |     Low      |         Mid-High          |
+
 Counselor   |      Mid       |     Mid      |         Low-Mid.          |
+
 
 **Patient Stakeholder:** The financial risk will be low to users in comparison to inpatient counseling
 which ranges from around [1] $750-$1000 a week[2017]. Their costs would be a combination of
