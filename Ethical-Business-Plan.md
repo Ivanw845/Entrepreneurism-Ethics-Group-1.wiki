@@ -25,3 +25,5 @@ sobriety?
 		How do we reach our target audience?
 			Who *is* our target audience?
 		How can we tackle our user's problems in a meaningful way?
+
+### C. OKRs
