@@ -26,13 +26,11 @@ sobriety?
 			Who *is* our target audience?
 		How can we tackle our user's problems in a meaningful way?
 
-### C. OKRs
+### C. Strategy with Ethical Impacts AND Ethical Safeguards
 
 
-OKR
-------------------------------------------------------------------------------------------------------------------------------------------
-Jonathan
-**2: One Objective & Key Result OKR:**
+**OKR 1:**
+
 Objective: Increase users app engagement in the next 90 days to help with possibility of relapse.
 Key result: Achieve 70% of active users for first their first 90 days
 Have users check-in daily
@@ -55,7 +53,7 @@ monthly raffles for gift cards. Users will upvote contributions they believe hel
 of the forums, or people who found encouraging words or advice. Key stakeholders are account
 holders, the company, and guidance counselors.
 
-**3: Ethical Impact(s)/Issues(s):**
+**Ethical Impact(s)/Issues(s):**
 **Patient Stakeholder:** The financial risk will be low to users in comparison to inpatient counseling
 which ranges from around [1] $750-$1000 a week[2017]. Their costs would be a combination of
 purchasing the health tracker ring, smart device such as a smartphone, a smart watch, internet
@@ -93,7 +91,7 @@ social security, address, name, birth date, etc. If that information were to be 
 victim to identity theft. Conflicting interest would be low since they are there to help people as a
 career choice.
 
-**4. Ethical Safeguards:**
+**Ethical Safeguards:**
 Users will be given a terms and conditions form that lists how their data will be collected and
 used. Most service location data would be used to simply notify users that they are near a
 location that could coax them into relapse. Company’s only interest with user data would be to
@@ -114,5 +112,4 @@ are well versed in this area of skill. Legal teams must be assembled to have law
 terms and services is also very important for the companies safe being. Collaborations with
 organizations that are well settled in would help maintain a good user - company relationship as
 well.
-------------------------------------------------------------------------------------------------------------------------------------------
-Sanad
+
