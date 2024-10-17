@@ -26,11 +26,7 @@ Key Questions
 
 		How can we best equip others with the tools they need to achieve     
 sobriety?
-
 		What does it mean to spend your time effectively?
-
 		How do we reach our target audience?
-
 			Who *is* our target audience?
-
 		How can we tackle our user's problems in a meaningful way?
