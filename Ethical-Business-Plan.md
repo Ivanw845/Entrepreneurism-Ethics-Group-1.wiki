@@ -137,12 +137,14 @@ One primary concern with Halcyon is the sensitive data being collected. Data min
 **Ethical Experts:** Ethical consulting firms or professional associations such as the International Association of Privacy Professionals (IAPP) with knowledge of HIPAA, GDPR, or other regional data protection regulations will help ensure compliance.
 **Implementation:** This safeguard can be implemented by conducting comprehensive data audits to identify non-essential data, developing a consent management interface in the app with granular options to opt out of specific data collection, and ensuring the user experience remains intuitive and accessible with disclosures about what each data option entails
 **Measuring Effectiveness:** Pushing user surveys about their experience/satisfaction with the data privacy controls and  monitoring how many users chose to opt in/out of different data categories
+
 **Fairness and Inclusivity in Predictive Models:**
 
 To reduce algorithmic bias from Halcyon’s machine learning models, they must be trained on diverse datasets to avoid disproportionately affecting certain use demographics. Regular algorithm audits will be conducted to align with best practices for algorithmic fairness, as discussed in the literature on the ethics of algorithms, which emphasizes the importance of fairness and inclusivity in automated decision-making systems [3].
 **Ethical Experts:** Ethical AI and data ethics specialists, such as those from academia or consulting firms that specialize in AI fairness will design the fairness criteria.
 **Implementation:** This safeguard can be implemented by using fairness-enhancing techniques like data re-weighting to ensure underrepresented groups are adequately represented and continuously refining the model by conducting regular bias audits that test the model’s decisions across different demographics. 
 **Measuring Effectiveness:** Measuring the false positive/negative rates across different demographics and collecting feedback from users about their experience with the relapse prediction system. 
+
 **Location Tracking Limitations and User Autonomy:**
 
 Given the sensitivity around location tracking, Halcyon needs to implement location tracking limitations to ensure that users maintain full autonomy over when and how their movements are tracked such as a manual toggle for location services and geofencing thresholds where tracking is activated under specific, user-defined conditions.
