@@ -29,7 +29,7 @@ sobriety?
 ### C. Strategy with Ethical Impacts AND Ethical Safeguards
 
 
-**OKR 1:**
+## **OKR 1:**
 
 **Objective:** Increase users app engagement in the next 90 days to help with possibility of relapse.
 Key result: Achieve 70% of active users for first their first 90 days
@@ -53,7 +53,7 @@ monthly raffles for gift cards. Users will upvote contributions they believe hel
 of the forums, or people who found encouraging words or advice. Key stakeholders are account
 holders, the company, and guidance counselors.
 
-**Ethical Impact(s)/Issues(s):**
+## **Ethical Impact(s)/Issues(s):**
 **Patient Stakeholder:** The financial risk will be low to users in comparison to inpatient counseling
 which ranges from around [1] $750-$1000 a week[2017]. Their costs would be a combination of
 purchasing the health tracker ring, smart device such as a smartphone, a smart watch, internet
@@ -91,7 +91,7 @@ social security, address, name, birth date, etc. If that information were to be 
 victim to identity theft. Conflicting interest would be low since they are there to help people as a
 career choice.
 
-**Ethical Safeguards:**
+## **Ethical Safeguards:**
 Users will be given a terms and conditions form that lists how their data will be collected and
 used. Most service location data would be used to simply notify users that they are near a
 location that could coax them into relapse. Company’s only interest with user data would be to
@@ -113,11 +113,11 @@ terms and services is also very important for the companies safe being. Collabor
 organizations that are well settled in would help maintain a good user - company relationship as
 well.
 
-**OKR 2:**
+## **OKR 2:**
 
 **Objective:** Halcyon will improve product effectiveness and reliability by reducing user relapse rates through data collection and self-reported data (surveys) from users. The app will collect and analyze user data, such as heart rate (to track stress), geolocation, and app engagement to identify when someone is at risk of relapse and develop predictive models based on the user’s historical data and behaviors to push alerts and personalized interventions. The app will also regularly survey users on relapse incidents and cross-check these with app usage trends and stress levels collected from the ring. Users at risk of relapse must receive timely notifications and actionable recommendations. The app's demographic would be users between the ages of 25-55, focusing on those in both early and sustained recovery, and is equally distributed among gender and race. Key stakeholders would include the users, addiction treatment centers, and public health organizations. The stakeholders are in a symbiotic relationship of sorts. Some users using the app may be recommended to a nearby Substance Abuse and Mental Health Services Administration (SAMHSA) office, while others may have been recommended the app/ring from their local addiction treatment center. 
 
-**Ethical Impact(s)/Issue(s):**
+## **Ethical Impact(s)/Issue(s):**
 
 **Privacy and Data Sensitivity:**
 
@@ -137,7 +137,7 @@ The app’s location tracking feature, while helpful in identifying high-risk ar
 
 **Scenario:** If the Halcyon app tracks users excessively it may come off as invasive. For example, if a recovering gambling addict is repeatedly flagged for simply passing by a casino on their commute to work, this could create a sense of surveillance, undermining their trust in the product.  This is akin to ethical debates that arose from the Apple iPhone location tracking case where users were unaware that their phones were storing detailed location history.
 
-**Ethical Safeguards:**
+## **Ethical Safeguards:**
 
 **Data Minimization and Consent Transparency:**
 
