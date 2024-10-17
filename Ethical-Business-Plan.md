@@ -9,7 +9,7 @@
 
 
 ### B. Long-term vision Statement
-###Goals: what are the goals?
+### Goals: what are the goals?
 			Improve the quality of life of recovering substance abuse users by helping them to reduce the likelihood of relapse through the use of a health tracking ring & app on their phone. Ring will notify the user when stress levels have increased, and suggest either physical/mental release through some activity provided by the app, or the option to speak to an AI guidance counselor / virtual AA meeting if one is happening soon. For people recovering from gambling/alcoholism, if they are within a few hundred feet of location and location services notice they are increasingly getting closer, the phone app will push notifications to remind users of their goal to remain clean of activity. The ring will remind users of how many days they have been sober, with reward checkpoints that include prizes/gifts short subscriptions to streaming services, food coupons, etc. Access to data such as nearby SAMHSA meeting locations. They will be able to track their sobriety on their physical ring and their phones. Users will check in daily to update their status, have a journal if they want to write out their thoughts and have a server to speak to other community members.
 
 ### Idea Origination
