@@ -191,7 +191,10 @@ Scenario: If Halcyon fails to apply cybersecurity practices, we are more likely 
 The past few years has proven that some predictive algorithms can make assumptions that don’t necessarily align with reality due to drawing from discriminatory factors and creating worse outcomes for users due to this bias. 
 If the algorithm used to flag users as at risk is too flawed, then users may be unnecessarily flagged and be given undue anxiety about the status. On the contrary, users who are not flagged when they should be are also at risk, due to not getting the warning when they need it.
 
-
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 ## **Ethical Safeguards:**
 
