@@ -59,6 +59,8 @@ holders, the company, and guidance counselors.
 | Customer  | mid  | high | mid |
 | Rehab centers  | low | mid | low |
 | Development team | low | low | low |
+
+
 **Patient Stakeholder:** The financial risk will be low to users in comparison to inpatient counseling
 which ranges from around [1] $750-$1000 a week[2017]. Their costs would be a combination of
 purchasing the health tracker ring, smart device such as a smartphone, a smart watch, internet
