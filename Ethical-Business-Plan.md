@@ -193,7 +193,7 @@ If the algorithm used to flag users as at risk is too flawed, then users may be 
 
 ## **Ethical Safeguards:**
 
-8*Encryption and data minimization**
+**Encryption and data minimization**
 By only collecting the necessary information for the processes of the application and encrypting what is actually collected, we can prevent incidents like that of Advocate Medical Group
 Cyber Security specialists would be employed for the purpose of ensuring our encryption and minimisation practices are up to industry standards
 The effectiveness of this practice will become more apparent the longer we go on without a breach in security, and even more apparent after the first breach so we can measure how effective our security practices were in minimizing the damage.
