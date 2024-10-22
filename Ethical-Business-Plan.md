@@ -169,3 +169,38 @@ Given the sensitivity around location tracking, Halcyon needs to implement locat
 
 **Measuring Effectiveness:** Monitoring how often users toggle on/off location services to asses satisfaction with autonomy controls and collecting feedback on whether users feel empowered to use location services.
 
+## **OKR 3:**
+
+**Objective:** Halcyon’s objective is to improve our clients well-being and quality by helping them through one of the most difficult processes in the world- addiction recovery. One of the primary challenges of this task would be finding our target audience, and challenging stigmas leveled against those in recovery. 
+According to the 2023 United States National Survey on Drug Use and Health (NSDUH): 48.5 million Americans (aged 12 and older) battled a substance use disorder in the past year. [1]
+
+Within a year, we would like to reach 100,000 of them. 
+
+We will achieve this by working with addiction rehabilitation centers, and other healthcare agencies. Our core demographic would be those struggling with substance disorders, and our key stakeholders would be rehab centers, those in recovery and any healthcare organizations that work with us.
+
+## **Ethical Impact(s)/Issue(s):**
+
+**Privacy and Data Sensitivity:**
+
+**Privacy concerns**
+Our application will collect several kinds of sensitive data, including but not limited to: User vitals, geolocation, and app usage data.
+By collecting this information, there are several professional ethical standards we must adhere to, including HIPAA (Health Insurance Portability and Accountability Act) and GDPR (General Data Protection Regulation). 
+Scenario: If Halcyon fails to apply cybersecurity practices, we are more likely to give threats an opportunity to breach user data, such a case has actually happened with the Advocate Healthcare Data Breach, in which Advocate Medical Group failed to apply the basic principle of encryption. [2]
+
+**Algorithm biases**
+The past few years has proven that some predictive algorithms can make assumptions that don’t necessarily align with reality due to drawing from discriminatory factors and creating worse outcomes for users due to this bias. 
+If the algorithm used to flag users as at risk is too flawed, then users may be unnecessarily flagged and be given undue anxiety about the status. On the contrary, users who are not flagged when they should be are also at risk, due to not getting the warning when they need it.
+
+## **Ethical Safeguards:**
+
+8*Encryption and data minimization**
+By only collecting the necessary information for the processes of the application and encrypting what is actually collected, we can prevent incidents like that of Advocate Medical Group
+Cyber Security specialists would be employed for the purpose of ensuring our encryption and minimisation practices are up to industry standards
+The effectiveness of this practice will become more apparent the longer we go on without a breach in security, and even more apparent after the first breach so we can measure how effective our security practices were in minimizing the damage.
+
+**Algorithm biases**
+Reducing algorithmic biases will be a matter of transparency and expertise
+The implementation will involve complete clarity on how the algorithm makes decisions and input from ethical experts with a specialization in AI fairness
+We can measure rates of false positives to ensure the safeguards effectiveness.
+
+
