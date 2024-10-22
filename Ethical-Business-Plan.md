@@ -56,9 +56,9 @@ holders, the company, and guidance counselors.
 ## **Ethical Impact(s)/Issues(s):**
 | Stakeholder | Financial Risk | Privacy Risk | Conflicting interest risk |
 | ------------- | ------------- | ------------- | ------------- |
-| Customer  | mid  | high | mid |
-| Rehab centers  | low | mid | low |
-| Development team | low | low | low |
+| Patient  | low-mid  | high | low-mid |
+| Company  | high | low | mid-high |
+| Cousnelor | mid | mid | low-mid |
 
 
 **Patient Stakeholder:** The financial risk will be low to users in comparison to inpatient counseling
