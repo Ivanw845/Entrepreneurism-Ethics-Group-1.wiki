@@ -58,7 +58,7 @@ holders, the company, and guidance counselors.
 | ------------- | ------------- | ------------- | ------------- |
 | Patient  | low-mid  | high | low-mid |
 | Company  | high | low | mid-high |
-| Cousnelor | mid | mid | low-mid |
+| Counselor | mid | mid | low-mid |
 
 
 **Patient Stakeholder:** The financial risk will be low to users in comparison to inpatient counseling
