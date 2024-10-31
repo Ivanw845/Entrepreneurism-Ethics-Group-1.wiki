@@ -31,7 +31,7 @@ sobriety?
 
 ## **OKR 1:**
 
-**Objective:** Increase users app engagement in the next 90 days to help with possibility of relapse.
+**Objective:** Increase users app engagement in the next 90 days to decrease possibility of relapse.
 Key result: Achieve 70% of active users for first their first 90 days
 Have users check-in daily
 Key result: Obtain 500 user interactions in support forums each month
