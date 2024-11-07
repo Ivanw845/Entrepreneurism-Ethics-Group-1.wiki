@@ -35,14 +35,14 @@ sobriety?
 **Key result:** Achieve 70% of active users for first their first 90 days
 Have users check-in daily  
 **Key result:** Obtain 500 user interactions in support forums each month
-Users with the most interactions will gain status / rewards
-Key result: Obtain 100 user weekly feedback
-Have a mix between users / counselor feedback for a gift card of $10
-Key result: Implement 2 new features based on users feedback within the 90-day period
-Increase usability for account holders
-Key result: Partner with 3 recovery organizations to provide resources and support within the app
-Increase outreach through already grounded organizations
-Key result: Get approval for Medicare to cover costs of subscription to application
+Users with the most interactions will gain status / rewards  
+**Key result:** Obtain 100 user weekly feedback
+Have a mix between users / counselor feedback for a gift card of $10  
+**Key result:** Implement 2 new features based on users feedback within the 90-day period
+Increase usability for account holders  
+**Key result:** Partner with 3 recovery organizations to provide resources and support within the app
+Increase outreach through already grounded organizations  
+**Key result:** Get approval for Medicare to cover costs of subscription to application
 One step towards increasing user app engagement in the next 90 days could be done
 through 500 user interactions in support forums each month. Similar to forums on the internet,
 where experienced users help guide those looking for help, support forums could be developed to
