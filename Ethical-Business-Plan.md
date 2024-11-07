@@ -33,8 +33,8 @@ sobriety?
 
 **Objective:** Increase users app engagement in the next 90 days to decrease possibility of relapse.  
 **Key result:** Achieve 70% of active users for first their first 90 days
-Have users check-in daily
-Key result: Obtain 500 user interactions in support forums each month
+Have users check-in daily  
+**Key result:** Obtain 500 user interactions in support forums each month
 Users with the most interactions will gain status / rewards
 Key result: Obtain 100 user weekly feedback
 Have a mix between users / counselor feedback for a gift card of $10
