@@ -44,15 +44,21 @@ sobriety?
 
 In the first year, we would like to achieve 65% daily active users.  
 
-**Key result:** New users will be scheduled to attend 90 meetings in their first 90 days.
+**Key result:** New users will be scheduled to attend 90 meetings in their first 90 days.  
 **Key result:** Users will be asked to contribute to forums weekly for their first year.
 
-Sustained user interaction will be achieved through daily tasks, and reinforce goal accomplishment by supplying users small rewards that are daily, weekly, and on 30 day periods. Support forums to help those who are looking for activities, strategies, or social interaction with people who deal with a similar difficulty.  
+**Metrics:**  
+Tracking Daily Active User Percentage (DAU%) will be used to track whether users are using the application daily, and a 90-Day retention rate will be used to track how long new users maintain daily interaction. Sustained user interaction will be achieved through daily tasks, and reinforce goal accomplishment by supplying users small rewards that are daily, weekly, and on 30 day periods. Support forums to help those who are looking for activities, strategies, or social interaction with people who deal with a similar difficulty.  
 
 ## **Ethical Impact(s)/Issues(s):**  
   
-**Privacy & Data Security:** Halcyon will collect multiple sources of sensitive data from users that will be used to increase the effectiveness of the application. Data such as daily locations and health levels, interactions in the forums, and sobriety dates are all sensitive data that must be handled with care. Halcyon must employ professional ethical standards described by Health Insurance Portability and Accountability Act (HIPAA) and General Data Protection Regulation (GDPR). Cybersecurity practices are also important to conform to so that users feel confidentiality with the application and Halcyon as a company. Users must be made aware and prompted to agree to the tracking of such information to avoid a similar case such as Google's class action lawsuit in 2023 for disclosing users' private personal information to third parties. [1] Furthermore, data anonymization should be applied whenever applicable so that it cannot be easily linked back to individual user profiles. 
+**Privacy & Data Security:** Halcyon will collect multiple sources of sensitive data from users that will be used to increase the effectiveness of the application. Data such as daily locations and health levels, interactions in the forums, and sobriety dates are all sensitive data that must be handled with care. Halcyon must employ professional ethical standards described by Health Insurance Portability and Accountability Act (HIPAA), General Data Protection Regulation (GDPR), and California Consumer Privacy Act (CCPA). Cybersecurity practices are also important to conform to so that users feel confidentiality with the application and Halcyon as a company. Users must be made aware and prompted to agree to the tracking of such information to avoid a similar case such as Google's class action lawsuit in 2023 for disclosing users' private personal information to third parties. [1] Furthermore, data anonymization should be applied whenever applicable so that it cannot be easily linked back to individual user profiles. 
   
+**Stigmatization & Discrimination:** Disclosure of sensitive data can lead to users being viewed down upon by their community if the sensitive data were to be released. Damages such as job prospects, or isolation can become issues for users.  
+  
+**Risk of Data Misuse by Third Parties:** Although Halcyon's goal is to not benefit from the tracking and selling of data, collaborations with other companies to help employ better methods of developing application software can lead to the mistreatment of the provided data. Halcyon must ensure that collaborative partners also hold stringent privacy and security practices.  
+  
+
 **** 
 | Stakeholder | Financial Risk | Privacy Risk | Conflicting interest risk |
 | ------------- | ------------- | ------------- | ------------- |
@@ -98,27 +104,13 @@ social security, address, name, birth date, etc. If that information were to be 
 victim to identity theft. Conflicting interest would be low since they are there to help people as a
 career choice.
 
-## **Ethical Safeguards:**
-Users will be given a terms and conditions form that lists how their data will be collected and
-used. Most service location data would be used to simply notify users that they are near a
-location that could coax them into relapse. Company’s only interest with user data would be to
-improve the location of bars, liquor stores, casinos, dispensaries, etc. to help nearby users avoid
-these areas. The only personal records that the person would need to have for their account
-would be their name, age, contact info, and the substance(s) they are recovering from. Health
-data is only monitored, not stored as of now due to no viable worth to the company. GPS location
-storing will not hold any user information attached to it, implementing safeguards used by
-companies such as Life360. Halcyon’s goal towards de-identifying data from users will be on the
-top of priorities along with ensuring a positive user environment. Life360 privacy policy is very
-clear on how data is used [3] We may share with third parties, including advertisers, Business
-Partners, and Service Providers, anonymized, aggregated and/or anonymous data we collect
-about you and other members, such as de-identified demographic information, de-identified
-location information, and information about the computer or device from which you access our
-Services, or the results of hashing your email address. Hiring ethical professionals would be very
-important when working with such a delicate topic and career, and most healthcare professionals
-are well versed in this area of skill. Legal teams must be assembled to have lawful distribution of
-terms and services is also very important for the companies safe being. Collaborations with
-organizations that are well settled in would help maintain a good user - company relationship as
-well.
+## **Ethical Safeguards:**  
+**Transparency and Clarity:** Open communication of data collections and listing all outside parties that will have access to the information must be clearly stated in the terms of use. Reasons for data collections should be communicated to the users for a solid understanding of how and why their data is collected. Any updates to policies, changes to software, or addition/removal of collaboration with third parties should be disclosed as well to maintain a trustworthy relationship between Halcyon and users. A thoroughly thought out terms and conditions should be written out with the help of organizations such as International Association of Privacy and Professionals (IAPP), HIPAA, GDPR, and CCPA.
+
+**Data Security Measures:** Halcyon will implement de-identification &  of users data to keep the majority of data collected private, anonymous, and safeguarded from the abuse of outside parties who do not hold the users best interest in mind. Users location services, health levels, and sobriety date will be de-identified from the users profile to ensure the users privacy is protected.  
+  
+**Informed Consent:** Halcyon will allow users to select what services they would like to implement, and which services they do not. Users must accept what services they select so that they are in control of what data is collected by Halcyon. Also, users must be allowed to select certain services to be applied while others are not. Complete transparency of how data collected from each service is used gives a good understanding to the user of how they would like to move forward with using the app. Explicit permission and granularity of consent are imperative to have the user in control of their data.  
+
 
 ## **OKR 2:**
 
