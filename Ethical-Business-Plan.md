@@ -67,43 +67,6 @@ Tracking Daily Active User Percentage (DAU%) will be used to track whether users
 | Counselor | mid | mid | low-mid |
 
 
-**Patient Stakeholder:** The financial risk will be low to users in comparison to inpatient counseling
-which ranges from around [1] $750-$1000 a week[2017]. Their costs would be a combination of
-purchasing the health tracker ring, smart device such as a smartphone, a smart watch, internet
-connection, & option to subscribe for guidance counseling. Considering that most people have a
-smart device and internet connection to begin with, their only new costs would be wanting to
-purchase the smart ring, or subscribing to the app for additional services. Privacy breaches could
-require subscription costs to increase to pay for lawsuits that the company may face due to data
-breaches. The patient holds a high privacy risk due to the fact that their location will be tracked
-daily along with their health levels. Software provided by the company should also not allow
-tracking of GPS location to ensure a good standing relationship between company and user. [2]
-Google’s class action lawsuit for the disclosing users’ private personal information to third
-parties[2023] is a reference to what software companies should avoid doing to keep good faith in
-their users. Google’s search engine was able to tap into users' cellphones gps locations and sell
-personal data to third parties for profit. To combat this, a transparent informed consent system
-will be implemented so users must accept data tracking options in their personal device. Users
-will be informed that any data collected will only be shared with counselors / organizations to
-better help with people’s recoveries, not for profit, and holds the same standards as patient
-confidentiality. Lastly, conflict of interest is medium for the users as the convenience of having
-an app will make it require data tracking, risking concerns of removal of such settings and
-inhibiting the app's ability to perform to its best ability.
-Company Stakeholder: Financial Risk is high due to data breaches being expensive when
-compensating users. Servers, security, data storage, and maintenance are expensive to operate as
-well. Keeping up with legal practices and ensuring all members are informed of the release of
-information to the company is at risk as well. For privacy, the company does not have much
-privacy of its own at risk due to being a public entity. Most records are visible to the public.
-Conflicting interest risk would be Mid-High. The company's goal is to help the betterment of its
-users by keeping them healthy and sober. If there were any suspicions or evidence portraying that
-the app influenced users to get back on to their addictions so that treatment were “prolonged”
-then that could cause a massive lawsuit that could be detrimental to the company.
-Counselor Stakeholder: Financial risk is mid due to them being an employee. If the company
-does well, the employee will thrive, however if the company goes under the employee will need
-to find a new job. This results in the employee at a minimum risk similar to roles at a different
-company. Privacy risks for themselves would be the leak of their personal identity data such as
-social security, address, name, birth date, etc. If that information were to be leaked, they could be
-victim to identity theft. Conflicting interest would be low since they are there to help people as a
-career choice.
-
 ## **Ethical Safeguards:**  
 **Transparency and Clarity:** Open communication of data collections and listing all outside parties that will have access to the information must be clearly stated in the terms of use. Reasons for data collections should be communicated to the users for a solid understanding of how and why their data is collected. Any updates to policies, changes to software, or addition/removal of collaboration with third parties should be disclosed as well to maintain a trustworthy relationship between Halcyon and users. A thoroughly thought out terms and conditions should be written out with the help of organizations such as International Association of Privacy and Professionals (IAPP), HIPAA, GDPR, and CCPA.
 
