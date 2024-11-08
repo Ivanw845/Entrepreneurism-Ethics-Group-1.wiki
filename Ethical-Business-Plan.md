@@ -39,7 +39,7 @@ sobriety?
 
 ## **OKR 1:**
 
-**Objective:** Halcyon's objective to increase new users daily engagement on virtual meetings for their first 90 days will help them stick to their journey towards recovery. Multiple addiction recovery centers have the focal point of 90 meetings in 90 days. Carolina Center for Recovery states: People new to sobriety receive a lot of advice from doctors and addiction treatment center staff to attending 90 meetings in 90 days because they help to get you out of the house and into the world, help deepen your commitment to sobriety, and increase your sense of community. [1]  
+**Objective:** Halcyon's objective to increase new users daily engagement on virtual meetings for their first 90 days will help them stick to their journey towards recovery. Multiple addiction recovery centers have the focal point of 90 meetings in 90 days. Carolina Center for Recovery states: People new to sobriety receive a lot of advice from doctors and addiction treatment center staff to attend 90 meetings in 90 days because they help to get you out of the house and into the world, help deepen your commitment to sobriety, and increase your sense of community. [1]  
   
 
 In the first year, we would like to achieve 65% daily active users.  
