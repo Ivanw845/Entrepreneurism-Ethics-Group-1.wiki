@@ -62,9 +62,9 @@ Tracking Daily Active User Percentage (DAU%) will be used to track whether users
 **** 
 | Stakeholder | Financial Risk | Privacy Risk | Conflicting interest risk |
 | ------------- | ------------- | ------------- | ------------- |
-| Patient  | low-mid  | high | low-mid |
-| Company  | high | low | mid-high |
-| Counselor | mid | mid | low-mid |
+| Patient  | low  | high | high |
+| Company  | high | low | high |
+| Counselor | high | low | mid |
 
 
 ## **Ethical Safeguards:**  
