@@ -1,4 +1,4 @@
-# Entrepreneur and Ethics Group 1
+````````# Entrepreneur and Ethics Group 1
 
 ## Item1: Ethical Business Plan
 
@@ -8,8 +8,8 @@
 		         
 
 
-### B. Long-term vision Statement
-
+### B. Long-term vision Statement  
+  
 **Goals:**
 
 
