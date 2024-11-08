@@ -9,8 +9,11 @@
 
 
 ### B. Long-term vision Statement
-**Goals:** 
-			Halcyon is dedicated to helping individuals reclaim their lives from addiction by guiding them back to a healthier time. Utilizing a smart ring and an accompanying app on smart devices—such as smartphones, tablets, or smartwatches—Halcyon empowers users to monitor their health metrics, identify nearby environmental triggers, and track their sobriety milestones.  
+> > > > > 
+***
+**Goals:**  
+
+Halcyon is dedicated to helping individuals reclaim their lives from addiction by guiding them back to a healthier time. Utilizing a smart ring and an accompanying app on smart devices—such as smartphones, tablets, or smartwatches—Halcyon empowers users to monitor their health metrics, identify nearby environmental triggers, and track their sobriety milestones.  
   
 The app measures vital health indicators, including heart rate, oxygen levels, and stress levels, to detect cravings associated with addiction. Through geo-location capabilities, it alerts users when they are approaching potential triggers like bars, dispensaries, liquor stores, or casinos that may inspire relapse. When the app senses an increase in cravings—indicated by changes in health metrics or proximity to triggers—it offers a range of supportive strategies to help users remain committed to their recovery journey.  
 
