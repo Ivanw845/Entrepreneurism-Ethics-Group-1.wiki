@@ -39,29 +39,21 @@ sobriety?
 
 ## **OKR 1:**
 
-**Objective:** Increase users app engagement in the next 90 days to decrease possibility of relapse.  
-**Key result:** Achieve 70% of active users for first their first 90 days
-Have users check-in daily  
-**Key result:** Obtain 500 user interactions in support forums each month
-Users with the most interactions will gain status / rewards  
-**Key result:** Obtain 100 user weekly feedback
-Have a mix between users / counselor feedback for a gift card of $10  
-**Key result:** Implement 2 new features based on users feedback within the 90-day period
-Increase usability for account holders  
-**Key result:** Partner with 3 recovery organizations to provide resources and support within the app
-Increase outreach through already grounded organizations  
-**Key result:** Get approval for Medicare to cover costs of subscription to application
-One step towards increasing user app engagement in the next 90 days could be done
-through 500 user interactions in support forums each month. Similar to forums on the internet,
-where experienced users help guide those looking for help, support forums could be developed to
-help those who are looking for activities, strategies, or just an ear to listen to them when they
-want a more social connection rather than a guidance counselor. Users will be rewarded with
-points for contributing, allowing for tier levels to show ranking and enter participants into
-monthly raffles for gift cards. Users will upvote contributions they believe help with the success
-of the forums, or people who found encouraging words or advice. Key stakeholders are account
-holders, the company, and guidance counselors.
+**Objective:** Halcyon's objective to increase new users daily engagement on virtual meetings for their first 90 days will help them stick to their journey towards recovery. Multiple addiction recovery centers have the focal point of 90 meetings in 90 days. Carolina Center for Recovery states: People new to sobriety receive a lot of advice from doctors and addiction treatment center staff to attending 90 meetings in 90 days because they help to get you out of the house and into the world, help deepen your commitment to sobriety, and increase your sense of community. [1]  
+  
 
-## **Ethical Impact(s)/Issues(s):**
+In the first year, we would like to achieve 65% daily active users.  
+
+**Key result:** New users will be scheduled to attend 90 meetings in their first 90 days.
+**Key result:** Users will be asked to contribute to forums weekly for their first year.
+
+Sustained user interaction will be achieved through daily tasks, and reinforce goal accomplishment by supplying users small rewards that are daily, weekly, and on 30 day periods. Support forums to help those who are looking for activities, strategies, or social interaction with people who deal with a similar difficulty.  
+
+## **Ethical Impact(s)/Issues(s):**  
+  
+**Privacy & Data Security:** Halcyon will collect multiple sources of sensitive data from users that will be used to increase the effectiveness of the application. Data such as daily locations and health levels, interactions in the forums, and sobriety dates are all sensitive data that must be handled with care. Halcyon must employ professional ethical standards described by Health Insurance Portability and Accountability Act (HIPAA) and General Data Protection Regulation (GDPR). Cybersecurity practices are also important to conform to so that users feel confidentiality with the application and Halcyon as a company. Users must be made aware and prompted to agree to the tracking of such information to avoid a similar case such as Google's class action lawsuit in 2023 for disclosing users' private personal information to third parties. [1] Furthermore, data anonymization should be applied whenever applicable so that it cannot be easily linked back to individual user profiles. 
+  
+**** 
 | Stakeholder | Financial Risk | Privacy Risk | Conflicting interest risk |
 | ------------- | ------------- | ------------- | ------------- |
 | Patient  | low-mid  | high | low-mid |
