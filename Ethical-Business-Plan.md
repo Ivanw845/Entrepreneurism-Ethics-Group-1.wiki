@@ -77,8 +77,8 @@ Tracking Daily Active User Percentage (DAU%) will be used to track whether users
 
 ## **OKR 2:**
 
-**Objective:** Halcyon will improve product effectiveness and reliability by reducing user relapse rates through data collection and self-reported data (surveys) from users. 
-The app will collect and analyze user data, such as heart rate (to track stress), geolocation, and app engagement to identify when someone is at risk of relapse and develop predictive models based on the user’s historical data and behaviors to push alerts and personalized interventions. The app will also regularly survey users on relapse incidents and cross-check these with app usage trends and stress levels collected from the ring. Users at risk of relapse must receive timely notifications and actionable recommendations. 
+**Objective:** Halcyon will improve product effectiveness and reliability by reducing user relapse rates through data collection and self-reported data (surveys) from users. The app will collect and analyze user data, such as heart rate (to track stress), geolocation, and app engagement to identify when someone is at risk of relapse and develop predictive models based on the user’s historical data and behaviors to push alerts and personalized interventions. The app will also regularly survey users on relapse incidents and cross-check these with app usage trends and stress levels collected from the ring. Users at risk of relapse must receive timely notifications and actionable recommendations. 
+
 The app's demographic would be users between the ages of 25-55, focusing on those in both early and sustained recovery, and is equally distributed among gender and race. Key stakeholders would include the users, addiction treatment centers, and public health organizations. The stakeholders are in a symbiotic relationship of sorts. Some users using the app may be recommended to a nearby Substance Abuse and Mental Health Services Administration (SAMHSA) office, while others may have been recommended the app/ring from their local addiction treatment center. 
 
 
