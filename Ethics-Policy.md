@@ -1,4 +1,4 @@
-###Ethics Board
+### Ethics Board
 
 - **Tristan Harris:**
 
