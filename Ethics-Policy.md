@@ -2,7 +2,7 @@
 
 - **Tristan Harris:**
 
-Tristan Harris is a former design ethicist at Google and the co-founder of the Center for Humane Technology, an organization dedicated to realigning technology with humanity's best interests. Harris has spent years advocating for ethical technology design, particularly focusing on reducing the addictive qualities of digital platforms. His background makes him an essential board member for ensuring our app prioritizes user well-being and avoids unintentional harm. His experience with ethical tech practices aligns perfectly with your company’s mission to empower users struggling with addiction rather than exploit them.
+Tristan Harris is a former design ethicist at Google and the co-founder of the Center for Humane Technology, an organization dedicated to realigning technology with humanity's best interests. Harris has spent years advocating for ethical technology design, particularly focusing on reducing the addictive qualities of digital platforms. His background makes him an essential board member for ensuring our app prioritizes user well-being and avoids unintentional harm. His experience with ethical tech practices aligns perfectly with our company’s mission to empower users struggling with addiction rather than exploit them.
 
 - **Brad Smith:**
 
