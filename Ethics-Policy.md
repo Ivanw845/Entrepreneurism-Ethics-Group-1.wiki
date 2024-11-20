@@ -36,7 +36,7 @@ Continuous research and improvement allows Halcyon to better help patients. The 
 
 Inclusiveness is very important in the process of recovery. Encouraging diverse cultural, racial, and gender identities ensures the app welcomes everyone. Discrimination is not tolerated and acts of it will be enforced. Research and development of the app to use non-stigmatizing and positive language is a foundational process to provide a harmonious environment.
 
-- *Accountability:***
+- **Accountability:**
 
 The creation of an ethics board / advisory committee to oversee the app policies and updates helps Halcyon be accountable for the betterment of its users and provide the safe space required for the progression of recovery. Transparency in the collection of data allows for open conversations about how the app impacts users, as well as including publishing of the findings from anonymized data studies where applicable. 
 
