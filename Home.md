@@ -3,8 +3,7 @@ Welcome to the Entrepreneurism-Ethics-Group-1 wiki!
 Entrepreneur and Ethics Group 1
 
 Item1: Ethical Business Plan
-A. Company Name
-	Title Ideas: Halcyon
+- **Company Name* <br />  Halcyon
 		         
 
 
