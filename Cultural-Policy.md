@@ -5,11 +5,11 @@
 
 - **Motivation:** Halcyon is motivated by the personal journeys and challenges faced by all those in recovery. We honor and respect the dignity and courage of all those who have undergone, and are undergoing recovery. We strongly disapprove of environments that facilitate addictive behaviors and encourage those in recovery to position themselves in the best possible position to undergo a successful recovery. Halcyon would be honored to be a part of your recovery story. We work with you, not just as a service provider but as a partner, ensuring you are fully supported in your recovery journey. <br /> <br /> At Halcyon, we understand that one of the most dangerous, but sometimes unavoidable, parts of the recovery process is relapse. Using our product, we seek to minimize this behavior and provide proactive strategies to address setbacks before they become obstacles. Our tools offer real-time support, helping users stay connected to their recovery plan and to those who are a part of their support network. Through continuous progress tracking and personalized recommendations, we aim to guide our users toward lasting success.
 
-- **Summary:** 
-Health
-Safety
-Privacy
-Integrity
+- **Summary:**  <br /> 
+Health <br /> 
+Safety <br /> 
+Privacy <br /> 
+Integrity <br /> 
 Recovery
 
 
