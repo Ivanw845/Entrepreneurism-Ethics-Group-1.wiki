@@ -1,3 +1,4 @@
+###Cultural Policy
 
 A.Core Values- We at Halcyon value the health, wellbeing, safety, and privacy of our clients. We are committed to improving the health and wellbeing of those who use our services through facilitating recovery and an understanding of the addiction recovery process. We value our users' privacy and safety by maintaining good security practices and protecting our users' data. We believe in a holistic approach to recovery that includes emotional, mental, and physical well-being, recognizing that addiction is a complex issue that requires multifaceted solutions. Through our services, we aim to empower individuals to take control of their recovery journey with the support they need.
 
