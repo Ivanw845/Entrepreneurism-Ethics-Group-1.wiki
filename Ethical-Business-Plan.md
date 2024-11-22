@@ -52,7 +52,7 @@ Tracking Daily Active User Percentage (DAU%) will be used to track whether users
 
 ## **Ethical Impact(s)/Issues(s):**  
   
-**Privacy & Data Security:** Halcyon will collect multiple sources of sensitive data from users that will be used to increase the effectiveness of the application. Data such as daily locations and health levels, interactions in the forums, and sobriety dates are all sensitive data that must be handled with care. Halcyon must employ professional ethical standards described by Health Insurance Portability and Accountability Act (HIPAA), General Data Protection Regulation (GDPR), and California Consumer Privacy Act (CCPA). Cybersecurity practices are also important to conform to so that users feel confidentiality with the application and Halcyon as a company. Users must be made aware and prompted to agree to the tracking of such information to avoid a similar case such as Google's class action lawsuit in 2023 for disclosing users' private personal information to third parties. [1] Furthermore, data anonymization should be applied whenever applicable so that it cannot be easily linked back to individual user profiles. 
+**Privacy & Data Security:** Halcyon will collect multiple sources of sensitive data from users that will be used to increase the effectiveness of the application. Data such as daily locations and health levels, interactions in the forums, and sobriety dates are all sensitive data that must be handled with care. Halcyon must employ professional ethical standards described by Health Insurance Portability and Accountability Act (HIPAA), General Data Protection Regulation (GDPR), and California Consumer Privacy Act (CCPA). Cybersecurity practices are also important to conform to so that users feel confidentiality with the application and Halcyon as a company. Users must be made aware and prompted to agree to the tracking of such information to avoid a similar case such as Google's class action lawsuit in 2023 for disclosing users' private personal information to third parties. [2] Furthermore, data anonymization should be applied whenever applicable so that it cannot be easily linked back to individual user profiles. 
   
 **Stigmatization & Discrimination:** Disclosure of sensitive data can lead to users being viewed down upon by their community if the sensitive data were to be released. Damages such as job prospects, or isolation can become issues for users.  
   
@@ -144,7 +144,7 @@ Given the sensitivity around location tracking, Halcyon needs to implement locat
 ## **OKR 3:**
 
 **Objective:** Halcyon’s objective is to improve our clients well-being and quality by helping them through one of the most difficult processes in the world- addiction recovery. One of the primary challenges of this task would be finding our target audience, and challenging stigmas leveled against those in recovery. 
-According to the 2023 United States National Survey on Drug Use and Health (NSDUH): 48.5 million Americans (aged 12 and older) battled a substance use disorder in the past year. [1]
+According to the 2023 United States National Survey on Drug Use and Health (NSDUH): 48.5 million Americans (aged 12 and older) battled a substance use disorder in the past year. [6]
 
 Within a year, we would like to reach 100,000 of them. 
 
@@ -157,7 +157,7 @@ We will achieve this by working with addiction rehabilitation centers, and other
 **Privacy concerns**
 Our application will collect several kinds of sensitive data, including but not limited to: User vitals, geolocation, and app usage data.
 By collecting this information, there are several professional ethical standards we must adhere to, including HIPAA (Health Insurance Portability and Accountability Act) and GDPR (General Data Protection Regulation). 
-Scenario: If Halcyon fails to apply cybersecurity practices, we are more likely to give threats an opportunity to breach user data, such a case has actually happened with the Advocate Healthcare Data Breach, in which Advocate Medical Group failed to apply the basic principle of encryption. [2]
+Scenario: If Halcyon fails to apply cybersecurity practices, we are more likely to give threats an opportunity to breach user data, such a case has actually happened with the Advocate Healthcare Data Breach, in which Advocate Medical Group failed to apply the basic principle of encryption. [7]
 
 **Algorithm biases**
 The past few years has proven that some predictive algorithms can make assumptions that don’t necessarily align with reality due to drawing from discriminatory factors and creating worse outcomes for users due to this bias. 
