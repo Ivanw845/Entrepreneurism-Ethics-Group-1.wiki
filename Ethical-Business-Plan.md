@@ -88,7 +88,7 @@ The app's demographic would be users between the ages of 25-55, focusing on thos
 
 The Halcyon app/ring collects health data including stress levels and location history to monitor users and alert them of potential relapse risks. Handling this sensitive information raises privacy concerns, particularly in compliance with HIPAA (Health Insurance Portability and Accountability Act) or GDPR (General Data Protection Regulation). 
 
-**Scenario:** If Halcyon collects sensitive data like a user’s stress patterns or location and this data is later exposed or shared with third parties without consent, it can lead to severe consequences. One such example is the Google Health case in which Google was scrutinized for accessing patient health data without consent through its partnership with Ascension Health [1]. They received backlash due to the lack of transparency and consent from patients.
+**Scenario:** If Halcyon collects sensitive data like a user’s stress patterns or location and this data is later exposed or shared with third parties without consent, it can lead to severe consequences. One such example is the Google Health case in which Google was scrutinized for accessing patient health data without consent through its partnership with Ascension Health [3]. They received backlash due to the lack of transparency and consent from patients.
 
 **Predictive Algorithm Bias:**
 
@@ -100,7 +100,7 @@ The AI models used by the Halcyon app to predict relapses among users could unin
 
 The app’s location tracking feature, while helpful in identifying high-risk areas that can lead to a relapse, can be viewed as a potential infringement on personal freedoms. 
 
-**Scenario:** If the Halcyon app tracks users excessively it may come off as invasive. For example, if a recovering gambling addict is repeatedly flagged for simply passing by a casino on their commute to work, this could create a sense of surveillance, undermining their trust in the product.  This is akin to ethical debates that arose from the Apple iPhone location tracking case where users were unaware that their phones were storing detailed location history.
+**Scenario:** If the Halcyon app tracks users excessively it may come off as invasive. For example, if a recovering gambling addict is repeatedly flagged for simply passing by a casino on their commute to work, this could create a sense of surveillance, undermining their trust in the product.  This is akin to ethical debates that arose from the Apple iPhone location tracking case where users were unaware that their phones were storing detailed location history [4].
 
 | Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk |
 |----------|----------|----------|----------|
@@ -123,7 +123,7 @@ One primary concern with Halcyon is the sensitive data being collected. Data min
 
 **Fairness and Inclusivity in Predictive Models:**
 
-To reduce algorithmic bias from Halcyon’s machine learning models, they must be trained on diverse datasets to avoid disproportionately affecting certain use demographics. Regular algorithm audits will be conducted to align with best practices for algorithmic fairness, as discussed in the literature on the ethics of algorithms, which emphasizes the importance of fairness and inclusivity in automated decision-making systems.
+To reduce algorithmic bias from Halcyon’s machine learning models, they must be trained on diverse datasets to avoid disproportionately affecting certain use demographics. Regular algorithm audits will be conducted to align with best practices for algorithmic fairness, as discussed in the literature on the ethics of algorithms, which emphasizes the importance of fairness and inclusivity in automated decision-making systems [5].
 
 **Ethical Experts:** Ethical AI and data ethics specialists, such as those from academia or consulting firms that specialize in AI fairness will design the fairness criteria.
 
