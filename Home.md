@@ -10,4 +10,4 @@ CS 230: Computing and Social Responsibility
   
 Dr. Lynne Grewe  
   
-September 23, 2024
+October 20, 2024
