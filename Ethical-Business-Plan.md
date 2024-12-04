@@ -10,7 +10,7 @@
 
 ### B. Long-term vision Statement  
   
-**Goals:** Halcyon is dedicated to helping individuals reclaim their lives from addiction by guiding them back to a healthier time. Utilizing a smart ring and an accompanying app on smart devices—such as smartphones, tablets, or smartwatches—Halcyon empowers users to monitor their health metrics, identify nearby environmental triggers, and track their sobriety milestones.  
+**B.1 Goals:** Halcyon is dedicated to helping individuals reclaim their lives from addiction by guiding them back to a healthier time. Utilizing a smart ring and an accompanying app on smart devices—such as smartphones, tablets, or smartwatches—Halcyon empowers users to monitor their health metrics, identify nearby environmental triggers, and track their sobriety milestones.  
   
 The app measures vital health indicators, including heart rate, oxygen levels, and stress levels, to detect cravings associated with addiction. Through geo-location capabilities, it alerts users when they are approaching potential triggers like bars, dispensaries, liquor stores, or casinos that may inspire relapse. When the app senses an increase in cravings—indicated by changes in health metrics or proximity to triggers—it offers a range of supportive strategies to help users remain committed to their recovery journey.  
 
@@ -20,13 +20,13 @@ These strategies may include physical and mental release exercises, contact info
 Halcyon employs positive reinforcement through daily check-ins that celebrate users' sobriety milestones, reward checkpoints offering prizes and gift cards, and promotional codes for trial subscriptions to various helpful services. Importantly, data collected from users is strictly used to enhance app functionality, improve accuracy in detecting environmental triggers and health changes related to cravings, and foster community growth.  
   
 
-**Idea Origination:**
+**B.2 Idea Origination:**
 	The road to sobriety is bumpy and one major hurdle that stands in the way for many people is relapse. It takes a great deal of strength to refrain from going back to your old habits and we wanted to make the journey easier for those seeking a better life. We created the app with the community in mind and wanted to make it a social hub for those who want to talk about their sobriety with others dealing with similar experiences. The ring was created to observe stress levels and offer activities outside of your addiction to help fill that void with new and healthy habits. We made daily push notifications to help remind you of your goals and keep you on track because we know the journey to sobriety is a daily battle and we want to be there with you every step of the way.
 
-**Purpose/Values/Mission:**
+**B.3 Purpose/Values/Mission:**
 	The purpose of this app is to increase the likelihood of success for users. We value & promote happy, healthy, and addiction-free lifestyles. Our mission is to help people stay addiction-free and continue on their path to sobriety. 
 
-**Key Questions:**
+**B.4 Key Questions:**
 		How can we best equip others with the tools they need to achieve     
 sobriety?
 		What does it mean to spend your time effectively?
