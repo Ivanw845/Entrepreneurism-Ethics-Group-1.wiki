@@ -28,11 +28,11 @@ Halcyon employs positive reinforcement through daily check-ins that celebrate us
 
 **B.4 Key Questions:**
 		How can we best equip others with the tools they need to achieve     
-sobriety?
-		What does it mean to spend your time effectively?
-		How do we reach our target audience?
-			Who *is* our target audience?
-		How can we tackle our user's problems in a meaningful way?
+sobriety?  
+		What does it mean to spend your time effectively?  
+		How do we reach our target audience?  
+			Who *is* our target audience?  
+		How can we tackle our user's problems in a meaningful way?  
 
 ### C. Strategy with Ethical Impacts AND Ethical Safeguards
 
