@@ -37,7 +37,7 @@ sobriety?
 ### C. Strategy with Ethical Impacts AND Ethical Safeguards
 
 
-## **OKR 1:**
+## **C.1 OKR 1:**
 
 **Objective:** Halcyon's objective to increase new users daily engagement on virtual meetings for their first 90 days will help them stick to their journey towards recovery. Multiple addiction recovery centers have the focal point of 90 meetings in 90 days. Carolina Center for Recovery states: People new to sobriety receive a lot of advice from doctors and addiction treatment center staff to attend 90 meetings in 90 days because they help to get you out of the house and into the world, help deepen your commitment to sobriety, and increase your sense of community. [1]  
   
@@ -47,10 +47,10 @@ In the first year, we would like to achieve 65% daily active users.
 **Key result:** New users will be scheduled to attend 90 meetings in their first 90 days.  
 **Key result:** Users will be asked to contribute to forums weekly for their first year.
 
-**Metrics:**  
+**C.2 Metrics:**  
 Tracking Daily Active User Percentage (DAU%) will be used to track whether users are using the application daily, and a 90-Day retention rate will be used to track how long new users maintain daily interaction. Sustained user interaction will be achieved through daily tasks, and reinforce goal accomplishment by supplying users small rewards that are daily, weekly, and on 30 day periods. Support forums to help those who are looking for activities, strategies, or social interaction with people who deal with a similar difficulty.  
 
-## **Ethical Impact(s)/Issues(s):**  
+## **C.3 Ethical Impact(s)/Issues(s):**  
   
 **Privacy & Data Security:** Halcyon will collect multiple sources of sensitive data from users that will be used to increase the effectiveness of the application. Data such as daily locations and health levels, interactions in the forums, and sobriety dates are all sensitive data that must be handled with care. Halcyon must employ professional ethical standards described by Health Insurance Portability and Accountability Act (HIPAA), General Data Protection Regulation (GDPR), and California Consumer Privacy Act (CCPA). Cybersecurity practices are also important to conform to so that users feel confidentiality with the application and Halcyon as a company. Users must be made aware and prompted to agree to the tracking of such information to avoid a similar case such as Google's class action lawsuit in 2023 for disclosing users' private personal information to third parties. [2] Furthermore, data anonymization should be applied whenever applicable so that it cannot be easily linked back to individual user profiles. 
   
@@ -67,7 +67,7 @@ Tracking Daily Active User Percentage (DAU%) will be used to track whether users
 | Counselor | high | low | mid |
 
 
-## **Ethical Safeguards:**  
+## **C.4 Ethical Safeguards:**  
 **Transparency and Clarity:** Open communication of data collections and listing all outside parties that will have access to the information must be clearly stated in the terms of use. Reasons for data collections should be communicated to the users for a solid understanding of how and why their data is collected. Any updates to policies, changes to software, or addition/removal of collaboration with third parties should be disclosed as well to maintain a trustworthy relationship between Halcyon and users. A thoroughly thought out terms and conditions should be written out with the help of organizations such as International Association of Privacy and Professionals (IAPP), HIPAA, GDPR, and CCPA.
 
 **Data Security Measures:** Halcyon will implement de-identification  of users data to keep the majority of data collected private, anonymous, and safeguarded from the abuse of outside parties who do not hold the users best interest in mind. Users location services, health levels, and sobriety date will be de-identified from the users profile to ensure the users privacy is protected.  
@@ -75,14 +75,14 @@ Tracking Daily Active User Percentage (DAU%) will be used to track whether users
 **Informed Consent:** Halcyon will allow users to select what services they would like to implement, and which services they do not. Users must accept what services they select so that they are in control of what data is collected by Halcyon. Also, users must be allowed to select certain services to be applied while others are not. Complete transparency of how data collected from each service is used gives a good understanding to the user of how they would like to move forward with using the app. Explicit permission and granularity of consent are imperative to have the user in control of their data.  
 
 
-## **OKR 2:**
+## **C.1/C.2 OKR 2:**
 
 **Objective:** Halcyon will improve product effectiveness and reliability by reducing user relapse rates through data collection and self-reported data (surveys) from users. The app will collect and analyze user data, such as heart rate (to track stress), geolocation, and app engagement to identify when someone is at risk of relapse and develop predictive models based on the user’s historical data and behaviors to push alerts and personalized interventions. The app will also regularly survey users on relapse incidents and cross-check these with app usage trends and stress levels collected from the ring. Users at risk of relapse must receive timely notifications and actionable recommendations. 
 
 The app's demographic would be users between the ages of 25-55, focusing on those in both early and sustained recovery, and is equally distributed among gender and race. Key stakeholders would include the users, addiction treatment centers, and public health organizations. The stakeholders are in a symbiotic relationship of sorts. Some users using the app may be recommended to a nearby Substance Abuse and Mental Health Services Administration (SAMHSA) office, while others may have been recommended the app/ring from their local addiction treatment center. 
 
 
-## **Ethical Impact(s)/Issue(s):**
+## **C.3 Ethical Impact(s)/Issue(s):**
 
 **Privacy and Data Sensitivity:**
 
@@ -109,7 +109,7 @@ The app’s location tracking feature, while helpful in identifying high-risk ar
 | Healthcare Agencies| Low| High| None|
 | Product Development Team| Low| Mid| Low|
 
-## **Ethical Safeguards:**
+## **C.4 Ethical Safeguards:**
 
 **Data Minimization and Consent Transparency:**
 
@@ -141,7 +141,7 @@ Given the sensitivity around location tracking, Halcyon needs to implement locat
 
 **Measuring Effectiveness:** Monitoring how often users toggle on/off location services to asses satisfaction with autonomy controls and collecting feedback on whether users feel empowered to use location services.
 
-## **OKR 3:**
+## **C.1/C.2 OKR 3:**
 
 **Objective:** Halcyon’s objective is to improve our clients well-being and quality by helping them through one of the most difficult processes in the world- addiction recovery. One of the primary challenges of this task would be finding our target audience, and challenging stigmas leveled against those in recovery. 
 According to the 2023 United States National Survey on Drug Use and Health (NSDUH): 48.5 million Americans (aged 12 and older) battled a substance use disorder in the past year. [6]
@@ -150,7 +150,7 @@ Within a year, we would like to reach 100,000 of them.
 
 We will achieve this by working with addiction rehabilitation centers, and other healthcare agencies. Our core demographic would be those struggling with substance disorders, and our key stakeholders would be rehab centers, those in recovery and any healthcare organizations that work with us.
 
-## **Ethical Impact(s)/Issue(s):**
+## **C.3 Ethical Impact(s)/Issue(s):**
 
 **Privacy and Data Sensitivity:**
 
@@ -169,7 +169,7 @@ If the algorithm used to flag users as at risk is too flawed, then users may be 
 | Rehab centers  | low | mid | low |
 | Development team | low | low | low |
 
-## **Ethical Safeguards:**
+## **C.4 Ethical Safeguards:**
 
 **Encryption and data minimization**
 By only collecting the necessary information for the processes of the application and encrypting what is actually collected, we can prevent incidents like that of Advocate Medical Group
