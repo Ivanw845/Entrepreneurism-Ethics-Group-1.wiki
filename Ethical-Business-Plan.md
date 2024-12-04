@@ -63,7 +63,13 @@ Tracking Daily Active User Percentage (DAU%) will be used to track whether users
 | ------------- | ------------- | ------------- | ------------- |
 | Patient  | low  | high | high |
 | Company  | high | low | high |
-| Counselor | high | low | mid |
+| Counselor/Insurance | high | low | mid |
+  
+**Patient Stakeholder:** Financial risk is low due to the cost being free to start. Privacy risk is high due to the patients personal information such as social security, medical forms, and daily health and gps location being tracked depending on their app settings. Conflicting interest risk is high because the users could be concerned about how their data is used, and may not want any data they generate to be used. This makes it difficult for Halcyon to improve the software with no data being accessible.  
+  
+**Company Stakeholder:** Financial risk is high because of unestablished client base and non-continuous income stream from sponsors/insurance companies. Privacy risk is low for the company because the majority of data that is generated/collected is from users. Lastly, the conflict interest risk is high because of the desire to collect data from users, but users are capable of negating any data be collected if users decide to opt out.  
+  
+**Counselor/Insurance:** Counselor and insurance companies have a high level of financial risk because they are sponsors/employees to a new company. They hold low privacy risk due to their data not being collected/held in the databases. Lastly, conflicting interest risk is mid because their goal is to find patients/help patients and they are not dependent on the app. They could use collected data to improve their own methods of recovery.  
 
 
 ## **C.4 Ethical Safeguards:**  
