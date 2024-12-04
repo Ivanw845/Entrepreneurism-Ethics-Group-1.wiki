@@ -26,7 +26,8 @@ Halcyon employs positive reinforcement through daily check-ins that celebrate us
 **B.3 Purpose/Values/Mission:**
 	The purpose of this app is to increase the likelihood of success for users. We value & promote happy, healthy, and addiction-free lifestyles. Our mission is to help people stay addiction-free and continue on their path to sobriety. 
 
-**B.4 Key Questions:**
+**B.4 Key Questions:**   
+
 		How can we best equip others with the tools they need to achieve     
 sobriety?  
 		What does it mean to spend your time effectively?  
