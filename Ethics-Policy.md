@@ -1,4 +1,4 @@
-### Ethical Policy
+### Core Items
 
 - **Privacy & Data Security:**
 
